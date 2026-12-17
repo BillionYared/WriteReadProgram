@@ -12,5 +12,5 @@ A simple beginner java Program that writes text to a file and then reads it back
 ## Group Members
 
 1. Yared Muluneh RCS/7740/26
-2. Yabsira f/mariam rcs 579 25
-3. Dagmawi fisha rcs 549 25
+2. Yabsira f/mariam RCS/579/25
+3. Dagmawi fisha RCS/549/25

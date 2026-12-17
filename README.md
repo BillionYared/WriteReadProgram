@@ -1,6 +1,6 @@
 # Write and Read File in Java
 
-A simple beginner java Program that writes text to a file and then reads it back.
+A simple java Program that writes text to a file and then reads it back.
 
 ## What it does
 
